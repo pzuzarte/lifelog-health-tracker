@@ -6,8 +6,47 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		36623A702F76D70B003313AC /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A6D2F76D70B003313AC /* TodayView.swift */; };
+		36623A712F76D70B003313AC /* TrackerField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A632F76D70B003313AC /* TrackerField.swift */; };
+		36623A732F76D70B003313AC /* FieldLogCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A6B2F76D70B003313AC /* FieldLogCard.swift */; };
+		36623A742F76D70B003313AC /* DayLogSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A692F76D70B003313AC /* DayLogSheet.swift */; };
+		36623A752F76D70B003313AC /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A6E2F76D70B003313AC /* TrendsView.swift */; };
+		36623A762F76D70B003313AC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A682F76D70B003313AC /* ContentView.swift */; };
+		36623A772F76D70B003313AC /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A672F76D70B003313AC /* CalendarView.swift */; };
+		36623A782F76D70B003313AC /* LogEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A622F76D70B003313AC /* LogEntry.swift */; };
+		36623A792F76D70B003313AC /* AddFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A662F76D70B003313AC /* AddFieldView.swift */; };
+		36623A7A2F76D70B003313AC /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A6A2F76D70B003313AC /* ExportView.swift */; };
+		36623A7B2F76D70B003313AC /* FieldsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A6C2F76D70B003313AC /* FieldsView.swift */; };
+		36623A7F2F78066B003313AC /* CorrelationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A7E2F78066B003313AC /* CorrelationEngine.swift */; };
+		36623A912F780D47003313AC /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A802F78067E003313AC /* InsightsView.swift */; };
+		36623A922F780D47003313AC /* trackerAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A652F76D70B003313AC /* trackerAppApp.swift */; };
+		36623A932F780D47003313AC /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A7C2F76DB86003313AC /* SeedData.swift */; };
+		36623A962F781E85003313AC /* PatternEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A952F781E85003313AC /* PatternEngine.swift */; };
+		36623A982F782C54003313AC /* WorkConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A972F782C54003313AC /* WorkConfig.swift */; };
+		36623A9A2F782C65003313AC /* WorkConfigEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36623A992F782C65003313AC /* WorkConfigEditor.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		36623A522F76D6BA003313AC /* trackerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = trackerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		36623A622F76D70B003313AC /* LogEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogEntry.swift; sourceTree = "<group>"; };
+		36623A632F76D70B003313AC /* TrackerField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerField.swift; sourceTree = "<group>"; };
+		36623A652F76D70B003313AC /* trackerAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = trackerAppApp.swift; sourceTree = "<group>"; };
+		36623A662F76D70B003313AC /* AddFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFieldView.swift; sourceTree = "<group>"; };
+		36623A672F76D70B003313AC /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		36623A682F76D70B003313AC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		36623A692F76D70B003313AC /* DayLogSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayLogSheet.swift; sourceTree = "<group>"; };
+		36623A6A2F76D70B003313AC /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		36623A6B2F76D70B003313AC /* FieldLogCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FieldLogCard.swift; sourceTree = "<group>"; };
+		36623A6C2F76D70B003313AC /* FieldsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FieldsView.swift; sourceTree = "<group>"; };
+		36623A6D2F76D70B003313AC /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		36623A6E2F76D70B003313AC /* TrendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsView.swift; sourceTree = "<group>"; };
+		36623A7C2F76DB86003313AC /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedData.swift; sourceTree = "<group>"; };
+		36623A7E2F78066B003313AC /* CorrelationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CorrelationEngine.swift; sourceTree = "<group>"; };
+		36623A802F78067E003313AC /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		36623A952F781E85003313AC /* PatternEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatternEngine.swift; sourceTree = "<group>"; };
+		36623A972F782C54003313AC /* WorkConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkConfig.swift; sourceTree = "<group>"; };
+		36623A992F782C65003313AC /* WorkConfigEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkConfigEditor.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +71,9 @@
 		36623A492F76D6BA003313AC = {
 			isa = PBXGroup;
 			children = (
+				36623A642F76D70B003313AC /* Models */,
+				36623A652F76D70B003313AC /* trackerAppApp.swift */,
+				36623A6F2F76D70B003313AC /* Views */,
 				36623A542F76D6BA003313AC /* trackerApp */,
 				36623A532F76D6BA003313AC /* Products */,
 			);
@@ -43,6 +85,37 @@
 				36623A522F76D6BA003313AC /* trackerApp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		36623A642F76D70B003313AC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				36623A972F782C54003313AC /* WorkConfig.swift */,
+				36623A952F781E85003313AC /* PatternEngine.swift */,
+				36623A7E2F78066B003313AC /* CorrelationEngine.swift */,
+				36623A622F76D70B003313AC /* LogEntry.swift */,
+				36623A632F76D70B003313AC /* TrackerField.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		36623A6F2F76D70B003313AC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				36623A992F782C65003313AC /* WorkConfigEditor.swift */,
+				36623A802F78067E003313AC /* InsightsView.swift */,
+				36623A7C2F76DB86003313AC /* SeedData.swift */,
+				36623A662F76D70B003313AC /* AddFieldView.swift */,
+				36623A672F76D70B003313AC /* CalendarView.swift */,
+				36623A682F76D70B003313AC /* ContentView.swift */,
+				36623A692F76D70B003313AC /* DayLogSheet.swift */,
+				36623A6A2F76D70B003313AC /* ExportView.swift */,
+				36623A6B2F76D70B003313AC /* FieldLogCard.swift */,
+				36623A6C2F76D70B003313AC /* FieldsView.swift */,
+				36623A6D2F76D70B003313AC /* TodayView.swift */,
+				36623A6E2F76D70B003313AC /* TrendsView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +192,24 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				36623A7F2F78066B003313AC /* CorrelationEngine.swift in Sources */,
+				36623A702F76D70B003313AC /* TodayView.swift in Sources */,
+				36623A962F781E85003313AC /* PatternEngine.swift in Sources */,
+				36623A712F76D70B003313AC /* TrackerField.swift in Sources */,
+				36623A732F76D70B003313AC /* FieldLogCard.swift in Sources */,
+				36623A742F76D70B003313AC /* DayLogSheet.swift in Sources */,
+				36623A752F76D70B003313AC /* TrendsView.swift in Sources */,
+				36623A982F782C54003313AC /* WorkConfig.swift in Sources */,
+				36623A762F76D70B003313AC /* ContentView.swift in Sources */,
+				36623A772F76D70B003313AC /* CalendarView.swift in Sources */,
+				36623A782F76D70B003313AC /* LogEntry.swift in Sources */,
+				36623A9A2F782C65003313AC /* WorkConfigEditor.swift in Sources */,
+				36623A792F76D70B003313AC /* AddFieldView.swift in Sources */,
+				36623A7A2F76D70B003313AC /* ExportView.swift in Sources */,
+				36623A7B2F76D70B003313AC /* FieldsView.swift in Sources */,
+				36623A912F780D47003313AC /* InsightsView.swift in Sources */,
+				36623A922F780D47003313AC /* trackerAppApp.swift in Sources */,
+				36623A932F780D47003313AC /* SeedData.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
